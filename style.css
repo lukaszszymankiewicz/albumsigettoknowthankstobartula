@@ -1,0 +1,26 @@
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background-image: url("bg2.png");
+}
+h1 {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  margin: 0;
+  padding: 12px;
+  text-align: center;
+  font-size: 4rem;
+  color: #ff00ff;
+  text-shadow: 4px 4px 0 #ffff00, 8px 8px 0 #00ffff;
+  z-index: 10;
+  pointer-events: none;
+}
+.album {
+  position: absolute;
+  width: 200px;
+  height: 200px;
+  border: 0;
+}
